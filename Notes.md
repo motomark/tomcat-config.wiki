@@ -1,6 +1,4 @@
-Welcome to the tomcat-config wiki!
-
-## Useful Config notes.
+## Useful Configuration notes.
 
 ### Setting up JMX for access via Oracle VirtualBox
 
