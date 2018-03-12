@@ -1,6 +1,7 @@
-## Useful Configuration notes.
 
 ### Setting up JMX for access via Oracle VirtualBox
+
+See Example: **server.xml** and **setenv.sh** in repository.
 
 Ref: [See Here](http://leranda.com/2012/02/jconsole-tomcat-and-virtualbox-nat/)
 
