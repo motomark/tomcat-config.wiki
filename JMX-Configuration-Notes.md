@@ -48,9 +48,10 @@ Then Run JConsole using Port: 10001
 #!/bin/bash
 while :
 do
-        jstack -l  |grep " "
+        jstack -l $1 |grep "$2 $3"
         sleep 1
 done
+
 </pre>
 
 First, find the java process ID of interest:
